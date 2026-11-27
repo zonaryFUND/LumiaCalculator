@@ -5,8 +5,8 @@ const table: DamageTableGenerator = props => ({
     basicAttack: ["standard"],
     skill: [
         [
-            { label: props.intl.formatMessage({ id: "subject.seres.q1-shield" }), origin: "Q", value: Constants.Q.first_damage, type: { type: "shield", target: "self" } },
-            { label: props.intl.formatMessage({ id: "subject.seres.q1-damage" }), origin: "Q", value: Constants.Q.second_damage },
+            { label: props.intl.formatMessage({ id: "subject.seres.q1-shield" }), origin: "Q", value: Constants.Q.shield.effect, type: { type: "shield", target: "self" } },
+            { label: props.intl.formatMessage({ id: "subject.seres.q1-damage" }), origin: "Q", value: Constants.Q.first_damage },
             { label: props.intl.formatMessage({ id: "subject.seres.q2-damage" }), origin: "Q", value: Constants.Q.second_damage }
         ],
         [{ label: "W", origin: "W", value: Constants.W.damage }],

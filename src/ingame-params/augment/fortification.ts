@@ -137,7 +137,7 @@ export default {
         duration: 1.5,
         status: {
             preventDamageRatio: {
-                base: 5,
+                base: 6,
                 level: 0.5
             }
         },
@@ -180,6 +180,6 @@ export default {
             defense: 1
         },
         // スタック追加獲得周期
-        cycle: 80
+        cycle: 90
     },
 }

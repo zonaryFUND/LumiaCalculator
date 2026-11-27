@@ -67,7 +67,7 @@ export default {
         "gauge_consumption": 20,
         // 暴走中範囲内1秒あたりダメージ
         "damage": {
-            "base": [60,70,80],
+            "base": [60,75,90],
             "amp": 25
         },
         // 暴走中範囲内の敵1人あたり体力回復

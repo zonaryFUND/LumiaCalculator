@@ -67,7 +67,7 @@ export default {
         "max_stack": 3,
         // 秘技-生死の刻印スタック消耗時ダメージ
         "damage": {
-            "base": 30,
+            "base": 15,
             "additionalAttack": 25,
             "targetMaxHP": {
                 "base": [4, 7, 10],

@@ -7,7 +7,7 @@ export default {
         // 3段目強化ダメージ
         "enhanced_damage": {
             "base": [60, 85, 110, 135, 160],
-            "attack": 65,
+            "attack": 75,
             "level": 3
         },
         // 強化時エアボーン時間基礎値

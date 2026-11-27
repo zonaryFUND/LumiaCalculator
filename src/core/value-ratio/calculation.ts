@@ -4,6 +4,7 @@ import { ValueRatio } from "./type";
 import { SubjectConfig } from "core/subject-dynamic/config";
 import { SkillKey } from "core/skill";
 import { extractSkillLevel } from "./extraction";
+import { baseSumOf } from "core/subject-dynamic/status/combine-components";
 
 type Response = { 
     static: Decimal
@@ -69,6 +70,8 @@ export function calculateValue(ratio: ValueRatio, status: Status, config: Subjec
                     return prev.static.add(status.attackPower.calculatedValue.percent(selectedValue));
                 case "additionalAttack":
                     return prev.static.add(status.attackPower.additionalValue?.percent(selectedValue) ?? 0);
+                case "baseAttack":
+                    return prev.static.add(baseSumOf(status.attackPower).percent(selectedValue));
                 case "basicAttackAmp":
                     return prev.static.addPercent(status.increaseBasicAttackDamageRatio.calculatedValue);
                 case "criticalChance":

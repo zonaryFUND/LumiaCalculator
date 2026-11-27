@@ -446,7 +446,7 @@
         "attackPower": 10,
         "attackPowerByLv": 3,
         "defense": 20,
-        "penetrationDefense": 10,
+        "penetrationDefense": 8,
         "code": 202406,
         "armorType": "Chest",
         "itemGrade": "Epic"
@@ -708,7 +708,7 @@
         "attackPowerByLv": 3,
         "defense": 20,
         "cooldownReduction": 10,
-        "penetrationDefense": 12,
+        "penetrationDefense": 10,
         "code": 202513,
         "armorType": "Chest",
         "itemGrade": "Legend"
@@ -920,7 +920,7 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 25,
+        "attackPower": 24,
         "attackSpeedRatio": 0.18,
         "criticalStrikeChance": 0.24,
         "code": 203415,
@@ -952,7 +952,7 @@
         "itemGrade": "Epic"
     },
     {
-        "skillAmp": 55,
+        "skillAmp": 50,
         "cooldownReduction": 10,
         "code": 205201,
         "armorType": "Arm",
@@ -1573,7 +1573,7 @@
         "itemGrade": "Legend"
     },
     {
-        "attackPower": 25,
+        "attackPower": 24,
         "attackSpeedRatio": 0.22,
         "criticalStrikeChance": 0.35,
         "code": 201518,

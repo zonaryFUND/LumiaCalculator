@@ -39,10 +39,10 @@ export default {
         // 壁ヒット時追加ダメージ
         "wall_damage": {
             "base": [100, 200, 300],
-            "amp": 70
+            "amp": 80
         },
         // 壁ヒット時エアボーン時間
-        "airborne": 0.3,
+        "airborne": 0.5,
         "cooldown": [80, 70, 60]
     },
     "T": {

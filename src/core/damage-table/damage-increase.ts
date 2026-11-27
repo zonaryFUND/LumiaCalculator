@@ -49,11 +49,15 @@ function entriesOf(components: StatusValueComponent[]): DamageIncreaseEntry[] {
  * - `basicAttackDamageFinalCorrectionRatio`（超集中型）: `type`が`basic`のときのみ適用する
  * - `increaseDamageRatio`（劣勢克服型）: `basic`・`skill`のいずれでも発生源を問わず適用する
  *
+ * `excluded`に含まれる翻訳テキストIDを持つ増加効果は、上記の条件を満たしていても除外する
+ * （`DamageTableUnit.excludedDamageIncrease`参照）
+ *
  * @param status 発生源のステータス
  * @param origin 効果の発生源（`DamageTableUnit.origin`）
  * @param type 効果の種類（`DamageTableUnit.type`）
+ * @param excluded 適用しない増加効果の翻訳テキストID（`DamageTableUnit.excludedDamageIncrease`）
  */
-export function damageIncreaseRatiosOf(status: Status, origin: ValueOrigin | undefined, type: DamageTableUnit["type"]): DamageIncreaseEntry[] {
+export function damageIncreaseRatiosOf(status: Status, origin: ValueOrigin | undefined, type: DamageTableUnit["type"], excluded?: string[]): DamageIncreaseEntry[] {
     if (type != undefined && type.type != "basic" && type.type != "skill") return [];
 
     const isSkillType = type == undefined || type.type == "skill";
@@ -65,7 +69,7 @@ export function damageIncreaseRatiosOf(status: Status, origin: ValueOrigin | und
         ...(isSkillType ? entriesOf(status.increaseSkillTypeDamageRatio.components) : []),
         ...(isBasicType ? entriesOf(status.basicAttackDamageFinalCorrectionRatio.components) : []),
         ...entriesOf(status.increaseDamageRatio.components)
-    ];
+    ].filter(entry => entry.labelIntlID == undefined || !excluded?.includes(entry.labelIntlID));
 }
 
 /**

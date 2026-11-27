@@ -2,7 +2,7 @@ export default {
     // 永続効果バフアイテム
     // 聖水
     holyWater: {
-        defense: 9   
+        defense: 8   
     },
     // 大還丹
     zenVitality: {

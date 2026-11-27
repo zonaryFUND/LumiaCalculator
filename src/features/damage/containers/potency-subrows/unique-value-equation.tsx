@@ -37,6 +37,8 @@ const UniqueValueEquation: React.FC<Props> = props => {
                                     return <FormattedMessage id="StatType/AttackPower" />;
                                 case "additionalAttack":
                                     return <FormattedMessage id="ToolTipType/AddAttackPower" />;
+                                case "baseAttack":
+                                    return <FormattedMessage id="app.base-attack" />;
                                 case "additionalMaxHP":
                                     return <FormattedMessage id="StatType/AddedHpAmount" />;
                                 case "maxHP":

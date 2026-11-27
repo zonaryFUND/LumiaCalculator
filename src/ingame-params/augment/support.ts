@@ -158,7 +158,7 @@ export default {
     // キャンピングガイド
     campingGuide: {
         // 毎晩のガジェットエネルギー追加獲得量
-        gadgetEnergy: 10,
+        gadgetEnergy: 15,
         // 料理直後のバフ
         movementSpeed: {
             effect: 0.8,

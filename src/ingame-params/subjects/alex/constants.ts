@@ -127,6 +127,6 @@ export default {
             "effect": [2,5,8]
         },
         // 近接武器装備時防御力増加
-        "defense": [6,12,18]
+        "defense": [4,10,16]
     }
 }

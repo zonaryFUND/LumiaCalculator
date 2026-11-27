@@ -22,7 +22,7 @@ export default {
         // 通常ダメージ
         "damage": {
             "base": [80, 110, 140, 170, 200],
-            "amp": 70
+            "amp": 75
         },
         // 移動速度減少
         "slow": {
@@ -32,7 +32,7 @@ export default {
         // 強化ダメージ
         "enhanced_damage": {
             "base": [100, 135, 170, 205, 240],
-            "amp": 85
+            "amp": 90
         },
         "cooldown": [9, 8.5, 8, 7.5, 7]
     },

@@ -17,7 +17,7 @@ export default {
             // 赤付着時移動速度減少
             "slow": {
                 "duration": 1,
-                "effect": 40
+                "effect": 50
             }
         },
         // 青
@@ -58,7 +58,7 @@ export default {
             "amp": 90
         },
         "cooldown": {
-            "constant": [13, 12, 11, 10, 9]
+            "constant": [12, 11, 10, 9, 8]
         }
     },
     "R": {

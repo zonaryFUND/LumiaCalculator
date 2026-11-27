@@ -1,0 +1,11 @@
+{
+    "subject.meissa.t-enhanced": "T強化基本攻撃 追加ダメージ",
+    "subject.meissa.t-critical-increase": "致命打による増加量",
+    "subject.meissa.w-arrow": "W エネルギーの矢(1本)",
+    "subject.meissa.w-arrow-max-hit": "W エネルギーの矢({value}本)",
+    "subject.meissa.r-first": "R1発目(1本)",
+    "subject.meissa.r-second": "R2発目",
+
+    "subject.meissa.t-buff": "フローコントロール(T) 強化効果",
+    "subject.meissa.t-healing-reduction": "フローコントロール(T) 治癒効果減少"
+}

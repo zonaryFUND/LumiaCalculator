@@ -11,7 +11,7 @@ export default {
     "W": {
         "damage": {
             "base": [60, 90, 120, 150, 180],
-            "amp": 50
+            "amp": 60
         },
         // 移動速度減少
         "slow": {

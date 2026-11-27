@@ -24,7 +24,7 @@ export default {
         "shield_duration": 0.75,
         // シールド量
         "shield": {
-            "base": [40, 55, 70, 85, 100],
+            "base": [20, 35, 50, 65, 80],
             "attack": 70
         },
         // 基本攻撃的中時効果時間延長

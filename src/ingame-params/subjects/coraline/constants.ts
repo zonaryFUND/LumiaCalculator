@@ -3,13 +3,13 @@ export default {
         // 通常ダメージ
         "damage": {
             "base": [50,90,130,170,210],
-            "amp": 80
+            "amp": 85
         },
         // 白鏡反射ダメージ
         "white_mirror_damage": {
             "base": [60,105,150,195,240],
-            "amp": 80,
-            "targetHP": [4,6,8,10,12]
+            "amp": 85,
+            "targetHP": [4,5,6,7,8]
         },
         // 白鏡反射的中時移動速度減少
         "white_mirror_slow": {
@@ -19,8 +19,8 @@ export default {
         // 黒鏡ダメージ
         "black_mirror_damage": {
             "base": [60,105,150,195,240],
-            "amp": 80,
-            "targetLostHP": [3,6,9,12,15]
+            "amp": 85,
+            "targetLostHP": [2,4,6,8,10]
         },
         // 黒鏡反射的中時移動速度減少
         "black_mirror_slow": {
@@ -51,7 +51,7 @@ export default {
         // 白鏡通過後ダメージ
         "white_mirror_damage": {
             "base": [80,110,140,170,200],
-            "amp": 65
+            "amp": 70
         },
         // 白鏡通過後束縛時間
         "white_mirror_bind": 0.8,
@@ -66,7 +66,7 @@ export default {
         // 黒鏡通過後ダメージ
         "black_mirror_damage": {
             "base": [80,110,140,170,200],
-            "amp": 65
+            "amp": 70
         },
         // 黒鏡通過後束縛時間
         "black_mirror_bind": 0.8,
@@ -108,7 +108,7 @@ export default {
         // 鏡の断片保持対象固定ダメージ
         "damage": {
             "base": [20,40,60,80,100],
-            "amp": 10
+            "amp": 8
         }
     }
 }

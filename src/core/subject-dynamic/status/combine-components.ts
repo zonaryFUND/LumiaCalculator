@@ -27,6 +27,21 @@ function groupComponentsAndAddXConvertedValue(components: StatusValueComponent[]
 }
 
 /**
+ * 計算済みステータス値から「基礎合計」（実験体自身の基礎値・レベル比例値・熟練度による上昇分。
+ * `origin: "subject-status"`の単純加算要素の合計）を求める
+ *
+ * `additionalValue`（追加分）と対になる値で、ダメージ計算のレシオで「基本攻撃力」（`baseAttack`）が参照する。
+ * 詳細は[status-model.md](../../../../docs/status-model.md)の「要素の合成順序」を参照
+ *
+ * @param value `calculateStatusValue()`等で計算済みのステータス値
+ */
+export function baseSumOf(value: StatusValue): Decimal {
+    return value.components
+        .filter(c => c.origin == "subject-status" && c.calculationType == "sum")
+        .reduce((prev, c) => prev.add(c.value.value ?? 0), new Decimal(0));
+}
+
+/**
  * ステータス構成単位の配列から最終ステータス計算値とその他必要な負荷情報をすべて求める
  * 
  * @param componentValue ステータス構成単位と制限を合わせた構造体

@@ -46,7 +46,7 @@ export default {
         },
         // 複数個のプロトコル違反が命中したときの2つ目以降のダメージ量割合
         multipleHitDamageReduction: 50,
-        cooldown: [60,45]
+        cooldown: [50,40]
     },
     // 赤嵐
     electric_shift: {
@@ -211,7 +211,7 @@ export default {
     plasmaDash: {
         damage: {
             base: [120, 150],
-            level: [5, 10]
+            level: [7, 12]
         },
         // 移動速度減少
         slow: {

@@ -35,7 +35,7 @@ const standardDamage: React.FC<Props> = props => {
     const skillLevel = extractSkillLevel(config, props.origin)
     const multiplier = extractMultiplier(props.multiplier, skillLevel);    
     const healPowerRatios = healPowerRatiosOf(status, props.type);
-    const damageIncreaseRatios = damageIncreaseRatiosOf(status, props.origin, props.type);
+    const damageIncreaseRatios = damageIncreaseRatiosOf(status, props.origin, props.type, props.excludedDamageIncrease);
     const percent = React.useMemo(() => props.type && ("percentExpression" in props.type) && props.type.percentExpression, [props.type]);
 
 

@@ -81,6 +81,7 @@ const BasicAttack: React.FC<Props> = (props) => {
                         origin={unit.origin}
                         value={unit.value}
                         multiplier={unit.multiplier}
+                        excludedDamageIncrease={unit.excludedDamageIncrease}
                     />
                 ];
             }

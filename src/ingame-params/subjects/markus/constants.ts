@@ -57,7 +57,7 @@ export default {
         },
         // 防御力減少
         "defense_down": {
-            "duration": 4,
+            "duration": 5,
             "effect": 15
         },
         // ショック状態発動時クールダウン減少

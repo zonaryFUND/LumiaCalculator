@@ -42,7 +42,7 @@ export default {
         },
         // 強化時移動速度減少
         "enhance_slow": {
-            "duration": 1.5,
+            "duration": 2,
             "effect": 90
         },
         "cooldown": [15, 14, 13, 12, 11]

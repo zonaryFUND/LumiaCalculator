@@ -6,7 +6,7 @@
     },
     "mark_duration": 5,
     "mark_damage": {
-        "base": 40,
+        "base": 20,
         "attack": 25,
         "criticalChance": 50
     },

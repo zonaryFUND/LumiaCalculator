@@ -85,6 +85,15 @@ export type DamageTableUnit = {
     triggeredOnBasicAttack?: boolean
 
     /**
+     * 発生源のステータスが持つ与ダメージ増加効果（`damage-increase.ts`の`damageIncreaseRatiosOf`）のうち、
+     * この効果には適用しないものの翻訳テキストID（バフ・デバフ定義の`StatusValueComponent.intlID`）
+     *
+     * 通常の適用条件（発生源・ダメージ種別）は満たすが、特定のスキルの効果だけが個別に適用されない場合に用いる
+     * （例: メイサWのエネルギーの矢には、メイサTの「スキルで与えるダメージ増加」が適用されない）
+     */
+    excludedDamageIncrease?: string[]
+
+    /**
      * 与えたダメージに比例する回復量を得るスキルの場合に代入する
      * 
      * ダメージ量自体の表示項目ではこれを`undefined`にして、回復量を示す別項目でここに値を代入する

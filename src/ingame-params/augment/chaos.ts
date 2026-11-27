@@ -12,7 +12,7 @@ export default {
         // ダメージ
         damage: {
             base: 30,
-            level: 2
+            level: 3
         },
         // 効果発動時基本スキルクールダウン減少
         cooldownReduction: 35,

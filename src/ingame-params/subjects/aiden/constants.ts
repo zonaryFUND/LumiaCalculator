@@ -17,7 +17,7 @@ export default {
         // 電磁砲的中時移動速度減少
         "slow": {
             "duration": 0.6,
-            "effect": [25,30,35,40,45]
+            "effect": [40,45,50,55,60]
         },
         // 電磁砲的中時クールダウン減少
         "range_cooldown_reduction": 50,

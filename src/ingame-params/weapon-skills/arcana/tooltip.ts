@@ -16,8 +16,7 @@ export const info: SkillTooltipProps = {
     }),
     expansion: () => ({
         enumeratedValues: [
-            {labelIntlID: "ToolTipType/Damage", values: Constants.damage.base},
-            {labelIntlID: "ToolTipType/CoolTime", values: Constants.cooldown.constant}
+            {labelIntlID: "ToolTipType/Damage", values: Constants.damage.base}
         ]  
     })
 }

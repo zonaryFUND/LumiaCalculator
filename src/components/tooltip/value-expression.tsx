@@ -26,6 +26,7 @@ const defaultDictionary: {[key: string]: {key: string, className: string}} = {
     defense: {key: "app.value.defense", className: style.defense},
     attack: {key: "app.value.attack", className: style.attack},
     additionalAttack: {key: "app.value.additional-attack", className: style.attack},
+    baseAttack: {key: "app.value.base-attack", className: style.attack},
     basicAttackAmp: {key: "app.value.basic-attack-amp", className: style.attack},
     criticalChance: {key: "app.value.critical-chance", className: style.critical},
     penetrationDefense: {key: "app.value.penetration-defense", className: style.critical},

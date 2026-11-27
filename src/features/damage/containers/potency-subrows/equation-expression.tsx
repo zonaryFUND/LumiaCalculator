@@ -5,6 +5,7 @@ import { FormattedMessage } from "react-intl";
 import table from "components/common/table.module.styl";
 import { SubjectConfig } from "core/subject-dynamic/config";
 import { Status } from "core/subject-dynamic/status/type";
+import { baseSumOf } from "core/subject-dynamic/status/combine-components";
 
 /**
  * スキル威力計算式の各要素を結合するとき、「単に前項と+で結合する」か「前項までを()で括ってからxで結合する」のかを返す。
@@ -25,6 +26,7 @@ export function joinEquationStrategy(key: keyof ValueRatio): "add" | "multiply" 
         case "defense":
         case "attack":
         case "additionalAttack":
+        case "baseAttack":
         case "additionalAttackSpeed":
         case "penetrationDefense":
         case "amp":
@@ -81,6 +83,8 @@ export default function equationExpressionOf(
             return <EquationUnit labelIntlID="StatType/AttackPower" ratio={ratioElement} currentValue={status.attackPower.calculatedValue} percent />;
         case "additionalAttack":
             return <EquationUnit labelIntlID="ToolTipType/AddAttackPower" ratio={ratioElement} currentValue={status.attackPower.additionalValue} percent />;
+        case "baseAttack":
+            return <EquationUnit labelIntlID="app.base-attack" ratio={ratioElement} currentValue={baseSumOf(status.attackPower)} percent />;
         case "additionalAttackSpeed":
             return <EquationUnit labelIntlID="ToolTipType/AddAttackSpeedRatio" ratio={ratioElement} currentValue={status.attackSpeed.additionalValue} percent />;
         case "penetrationDefense":

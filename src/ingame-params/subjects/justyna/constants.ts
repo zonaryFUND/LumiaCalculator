@@ -48,7 +48,7 @@ export default {
         },
         "reuse_cost_increase": {
             // 再使用時にコストが重くなる効果の時間
-            "threshold": 3.5,
+            "threshold": 5.5,
             // 再使用時にコストが重くなる効果の増加量
             "amount": 25
         },

@@ -28,7 +28,7 @@ const criticalAvailable: React.FC<DamageTableUnit> = props => {
     // 通常ヒットダメージ（与ダメージ増加効果の適用前）
     // このコンポーネントは常に基本攻撃ダメージ属性の効果のみを表示するため、`type`を明示的に渡す
     const rawRegularDamage = calculateValue(props.value, status, config, props.origin).static;
-    const damageIncreaseRatios = damageIncreaseRatiosOf(status, props.origin, {type: "basic"});
+    const damageIncreaseRatios = damageIncreaseRatiosOf(status, props.origin, {type: "basic"}, props.excludedDamageIncrease);
     // 通常ヒットダメージ。乗算は交換法則が成り立つため、ここで適用しておけば致命打倍率・期待値倍率にも
     // 正しく反映される（超集中の実機検証式「攻撃力×基本攻撃増幅×致命打倍率×この補正」とも矛盾しない）
     const regularDamage = applyDamageIncrease(rawRegularDamage, damageIncreaseRatios);

@@ -49,6 +49,14 @@ export type ValueRatio = {
     additionalAttack?: ValueElement
 
     /**
+     * 基本攻撃力比例値
+     *
+     * 攻撃力のうち、実験体自身の基礎値・レベル比例値（・熟練度による上昇分）のみからなる「基礎合計」に比例する。
+     * 装備やバフによる上昇分は含まない（`additionalAttack`の逆。メイサT）
+     */
+    baseAttack?: ValueElement
+
+    /**
      * 基本攻撃増幅（現仕様では100以外代入されない）
      */
     basicAttackAmp?: ValueElement

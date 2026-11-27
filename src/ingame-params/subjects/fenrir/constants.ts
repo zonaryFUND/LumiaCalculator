@@ -113,7 +113,7 @@ export default {
             },
             "heal": {
                 "base": [10,15,20],
-                "additionalAttack": 12
+                "additionalAttack": 15
             }
         }
     }

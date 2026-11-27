@@ -9,7 +9,7 @@ export default {
     "W": {
         "damage": {
             "base": [30, 40, 50, 60, 70],
-            "attack": 65
+            "attack": 60
         },
         // このスキルで強化した攻撃が搾取効果を発動させたときのクールダウン減少（％）
         "cooldown_reduction": 30,

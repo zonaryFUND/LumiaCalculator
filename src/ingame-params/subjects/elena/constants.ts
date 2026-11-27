@@ -55,13 +55,13 @@ export default {
         "center_damage": {
             "base": [150,230,310],
             "amp": 60,
-            "additionalMaxHP": 12
+            "additionalMaxHP": 15
         },
         // 周辺ダメージ
         "outer_damage": {
-            "base": [110,180,250],
-            "amp": 40,
-            "additionalMaxHP": 8
+            "base": [120,200,280],
+            "amp": 45,
+            "additionalMaxHP": 12
         },
         "cooldown": [80,70,60]
     },

@@ -3,12 +3,12 @@ export default {
         // 最小チャージダメージ
         "min_damage": {
             "base": [20, 40, 60, 80, 100],
-            "attack": 40
+            "attack": 35
         },
         // 最大チャージダメージ
         "max_damage": {
             "base": [40, 80, 120, 160, 200],
-            "attack": 80
+            "attack": 70
         },
         // 最大チャージに達するまでの時間（秒）
         "charge_threshold": 4,

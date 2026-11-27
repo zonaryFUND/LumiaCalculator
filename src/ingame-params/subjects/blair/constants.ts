@@ -3,7 +3,7 @@ export default {
         // 1発目（振り下ろし）ダメージ
         "first_damage": {
             "base": [20,40,60,80,100],
-            "additionalAttack": [90,100,110,120,130],
+            "additionalAttack": [80,90,100,110,120],
             "targetMaxHP": {
                 "base": [1,1.5,2,2.5,3],
                 "additionalAttack": 4
@@ -12,7 +12,7 @@ export default {
         // 2発目（引き裂き）ダメージ
         "second_damage": {
             "base": [10,40,70,100,130],
-            "additionalAttack": [80,90,100,110,120]
+            "additionalAttack": [70,80,90,100,110]
         },
         "cooldown": [10,9.5,9,8.5,8],
         "vp_cost": [60,55,50,45,40]
@@ -177,7 +177,7 @@ export default {
     "D": {
         // 連携使用時到着地点ダメージ
         "damage": {
-            "attack": [65,85,105,125]
+            "attack": [60,80,100,120]
         },
         // 連携使用時与ダメージ比自己回復量
         "heal": {

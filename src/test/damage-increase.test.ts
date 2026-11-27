@@ -78,6 +78,17 @@ describe("damageIncreaseRatiosOf", () => {
         expect(result.map(e => e.labelIntlID)).toEqual(["item-skill.brute-enforcer", "augment.amplification-drone", "augment.dismantle-goliath"]);
     });
 
+    test("excludedに指定した翻訳テキストIDを持つ効果だけを除外し、同じフィールドの他の発生源は適用する（メイサWのエネルギーの矢）", () => {
+        const status = stubStatus({
+            increaseSkillDamageRatio: statusValueFromComponents([
+                { intlID: "CharacterState/Group/Name/1092120", value: 8 },
+                { intlID: "item-skill.brute-enforcer", value: 15 }
+            ])
+        });
+        expect(damageIncreaseRatiosOf(status, "W", { type: "skill" }).map(e => e.ratio.toNumber())).toEqual([8, 15]);
+        expect(damageIncreaseRatiosOf(status, "W", { type: "skill" }, ["CharacterState/Group/Name/1092120"]).map(e => e.labelIntlID)).toEqual(["item-skill.brute-enforcer"]);
+    });
+
     test("同一フィールドに複数の発生源が同時に書き込む場合（執行人+予熱-増幅など）、合算せず発生源ごとに独立した要素として返す", () => {
         const status = stubStatus({
             increaseSkillDamageRatio: statusValueFromComponents([

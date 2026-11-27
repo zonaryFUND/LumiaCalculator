@@ -45,7 +45,7 @@ export default {
         // 水晶持続時間
         "crystal_duration": 4,
         "damage": {
-            "base": [30,70,110],
+            "base": [30,65,100],
             "amp": 50     
         },
         // 水晶消費時移動速度増加

@@ -36,7 +36,7 @@ const uniqueExpression: React.FC<Props> = props => {
     });
     const valueClass = props.type ? style[props.type.type] : style.skill;
     const healPowerRatios = healPowerRatiosOf(status, props.type);
-    const damageIncreaseRatios = damageIncreaseRatiosOf(status, props.origin, props.type);
+    const damageIncreaseRatios = damageIncreaseRatiosOf(status, props.origin, props.type, props.excludedDamageIncrease);
 
     if (value.type == "critical") {
         // 致命打の可能性がある基本攻撃属性ダメージ。基礎値・致命打・期待値の3列を独立したセルとして

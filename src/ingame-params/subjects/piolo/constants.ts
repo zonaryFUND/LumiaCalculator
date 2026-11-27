@@ -101,7 +101,7 @@ export default {
         // 的中時シールド持続時間
         "shield_duration": 4,
         "shield": {
-            "base": [40, 100, 160],
+            "base": [50, 100, 150],
             "amp": 50
         },
         // 発動後基本攻撃的中時QWEクールダウン減少
