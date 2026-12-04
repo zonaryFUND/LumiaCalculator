@@ -3,7 +3,7 @@ export default {
         // フォーカスアロー 基本攻撃ダメージ
         damage: {
             base: [20,30,40,50,60],
-            attack: [120,125,130,135,140],
+            attack: [110,115,120,125,130],
             basicAttackAmp: 100
         },
         // 命中時のスキルクールダウン減少（秒）
@@ -23,7 +23,7 @@ export default {
         // エネルギーの矢（1本あたり）の追加スキルダメージ
         additional_arrow_damage: {
             base: [16,20,24,28,32],
-            attack: 18
+            attack: 15
         },
         cooldown: 10
     },
@@ -40,14 +40,14 @@ export default {
         // 1発目（1本あたり）のダメージ
         first_damage: {
             base: [50,67,84],
-            attack: 35,
-            targetHP: 5
+            attack: 30,
+            targetHP: 4
         },
         // 2発目のダメージ
         second_damage: {
-            base: [150,250,350],
+            base: [100,200,300],
             attack: 120,
-            targetLostHP: 12
+            targetLostHP: 10
         },
         cooldown: [100,90,80]
     },

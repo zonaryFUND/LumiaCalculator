@@ -55,7 +55,7 @@ export default {
         damage: {
             base: 30,
             level: 2,
-            additionalAttack: 65,
+            additionalAttack: 50,
             amp: 26
         },
         cooldown: 9,
