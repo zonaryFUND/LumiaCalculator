@@ -70,7 +70,7 @@ export default {
         "duration": 4,
         // ダブルショット1発目ダメージ
         "first_damage": {
-            "attack": 60,
+            "attack": 65,
             "basicAttackAmp": 100
         },
         // ダブルショット2発目ダメージ

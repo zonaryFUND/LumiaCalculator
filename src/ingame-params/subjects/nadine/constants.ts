@@ -68,7 +68,7 @@ export default {
         "count": 3,
         "damage": {
             "base": [100, 150, 200],
-            "additionalAttack": 75,
+            "additionalAttack": 85,
             "amp": 80,
             "stack": 1
         },

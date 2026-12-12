@@ -27,7 +27,7 @@ export default {
             "duration": 1,
             "effect": 60
         },
-        "cooldown": [8,7,6,5,4]
+        "cooldown": [7.5,6.5,5.5,4.5,3.5]
     },
     "W": {
         // 鏡にQEヒット時自己スキル増幅増加

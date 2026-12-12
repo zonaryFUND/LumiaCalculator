@@ -19,9 +19,9 @@ export default {
         reuse: 2.5,
         // 貫突ダメージ
         second_damage: {
-            base: [40,80,120,160,200],
-            amp: 55,
-            maxHP: 10
+            base: [60,100,140,180,220],
+            amp: 60,
+            maxHP: 12
         },
         // 貫突気絶時間
         stun: [0.6,0.65,0.7,0.75,0.8],

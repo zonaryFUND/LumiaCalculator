@@ -6,12 +6,12 @@
     },
     "mark_duration": 5,
     "mark_damage": {
-        "base": 20,
-        "attack": 25,
+        "base": 10,
+        "attack": 20,
         "criticalChance": 50
     },
     "ms": {
         "duration": 2,
-        "effect": 8
+        "effect": 10
     }
 }

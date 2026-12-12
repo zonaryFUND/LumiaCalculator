@@ -221,7 +221,7 @@ export default {
     wildDogMask: {
         // スタック0のときの追加ステータス
         base: {
-            lifeSteal: 1
+            lifeSteal: 2
         },
         // 最大スタック数
         maxStack: 80,

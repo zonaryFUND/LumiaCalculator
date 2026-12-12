@@ -12,7 +12,7 @@ export default {
     "W": {
         "heal": {
             "base": [40, 60, 80, 100, 120],
-            "maxHP": 4,
+            "maxHP": 5,
             "stack": 1
         },
         // 防御力増加

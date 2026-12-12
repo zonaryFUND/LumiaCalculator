@@ -44,7 +44,7 @@ export default {
         // 的中時自己移動速度増加量
         "movement_speed": {
             "duration": 2,
-            "effect": 25
+            "effect": 35
         },
         "cooldown": [8,7.5,7,6.5,6]
     },
@@ -105,7 +105,7 @@ export default {
             // 的中時自己移動速度増加量
             "movement_speed": {
                 "duration": 2,
-                "effect": 50
+                "effect": 60
             }
         },
         "E": {

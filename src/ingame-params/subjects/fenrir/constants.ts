@@ -64,12 +64,12 @@ export default {
             "duration": 1.5,
             "effect": {
                 "base": [150,200,250],
-                "attack": 80
+                "attack": 90
             }
         },
         "damage": {
             "base": [150,225,300],
-            "attack": 110
+            "attack": 100
         },
         // 移動速度減少
         "slow": {

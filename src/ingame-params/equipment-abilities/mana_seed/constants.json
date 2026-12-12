@@ -1,8 +1,8 @@
 {
     "amp_per_stack": 1,
-    "cooldown": 15,
-    "stack_gain_on_attack": 3,
+    "cooldown": 12,
+    "stack_gain_on_attack": 4,
     "stack_gain_on_time_pass": 5,
-    "max_stack": 20,
+    "max_stack": 25,
     "cooldown_reduction": 20
 }

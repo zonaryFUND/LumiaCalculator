@@ -85,7 +85,7 @@ export default {
         damage: {
             base: 10,
             level: 1,
-            targetMaxHP: 0.6
+            targetMaxHP: 0.5
         },
         cooldown: [50, 40]
     },

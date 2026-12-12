@@ -2,9 +2,9 @@
     "time_bound": 5,
     "threshold": 3,
     "damage": {
-        "base": 10,
+        "base": 5,
         "penetrationDefense": 50,
-        "additionalAttack": 10
+        "additionalAttack": 8
     },
     "duration": 4,
     "ms": 8,

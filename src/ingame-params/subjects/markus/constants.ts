@@ -10,7 +10,7 @@ export default {
             "additionalMaxHP": 16
         },
         // 追加与ダメージ比自己回復（％）
-        "heal": 120,
+        "heal": 130,
         // 持続時間
         "duration": 5,
         // 敵に向かって移動するときの移動速度増加
@@ -37,7 +37,7 @@ export default {
         "distance": 5,
         "damage": {
             "base": [60, 105, 150, 195, 240],
-            "attack": 70
+            "attack": 85
         },
         // ノックバック距離
         "knockback": 4,

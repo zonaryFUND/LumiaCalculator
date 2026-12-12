@@ -42,7 +42,7 @@ export default {
         // 効果中移動速度増加
         "movement_speed": [8, 10, 12],
         // 効果中攻撃速度増加
-        "attack_speed": [20, 25, 30],
+        "attack_speed": [20, 30, 40],
         // キル関与時持続時間延長
         "extend": 5,
         // 再使用時ダメージ基礎値

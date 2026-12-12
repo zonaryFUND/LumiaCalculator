@@ -1,8 +1,8 @@
 {
     "first_damage": {
-        "base": [40,70,100],
+        "base": [60,90,120],
         "additionalAttack": 40,
-        "amp": 20,
+        "amp": 25,
         "targetHP": 12
     },
     "slow": {

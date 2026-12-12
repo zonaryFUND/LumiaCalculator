@@ -19,9 +19,9 @@ export const info: SkillTooltipProps = {
             3: showEquation ? Constants.Q.second : Constants.Q.second_damage,
             4: showEquation ? Constants.Q.second_damage.base : Constants.Q.slow.duration,
             5: showEquation ? RatioPercent(Constants.Q.second_damage.attack) : RatioPercent(Constants.Q.slow.effect),
-            6: showEquation ? Constants.Q.slow.duration : `${Constants.Q.vf_gauge[skillLevel][0]}, ${Constants.Q.vf_gauge[skillLevel][1]}`,
+            6: showEquation ? Constants.Q.slow.duration : `${Constants.Q.vf_gauge[0]}, ${Constants.Q.vf_gauge[1]}`,
             7: showEquation ? RatioPercent(Constants.Q.slow.effect[skillLevel]) : RatioPercent(amp),
-            8: `${Constants.Q.vf_gauge[skillLevel][0]}, ${Constants.Q.vf_gauge[skillLevel][1]}`,
+            8: `${Constants.Q.vf_gauge[0]}, ${Constants.Q.vf_gauge[1]}`,
             9: RatioPercent(amp)
         }
     },
@@ -29,7 +29,6 @@ export const info: SkillTooltipProps = {
         enumeratedValues: [
             {labelIntlID: "ToolTipType/FirstDamage", values: Constants.Q.first_damage.base},
             {labelIntlID: "ToolTipType/SecondDamage", values: Constants.Q.second_damage.base},
-            {labelIntlID: "ToolTipType/AddVFGauge", values: Constants.Q.vf_gauge.map(v => `${v[0]}, ${v[1]}`)},
             {labelIntlID: "ToolTipType/DecreaseMoveRatio", values: Constants.Q.slow.effect, percent: true}
         ]  
     })

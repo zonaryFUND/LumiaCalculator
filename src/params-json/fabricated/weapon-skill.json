@@ -142,13 +142,13 @@
 		"skillCode": 6073001,
 		"name": "punishment",
 		"dmg": {
-			"base": 40,
-			"level": 5,
+			"base": 20,
+			"level": 3,
 			"additionalAttack": 50
 		},
 		"values": {
 			"base": 100,
-			"attack": 55,
+			"attack": 60,
 			"level": 5
 		}
 	},
@@ -656,13 +656,13 @@
 		"skillCode": 6073001,
 		"name": "punishment",
 		"dmg": {
-			"base": 40,
-			"level": 5,
+			"base": 20,
+			"level": 3,
 			"additionalAttack": 50
 		},
 		"values": {
 			"base": 100,
-			"attack": 55,
+			"attack": 60,
 			"level": 5
 		}
 	},
@@ -670,13 +670,13 @@
 		"skillCode": 6073001,
 		"name": "punishment",
 		"dmg": {
-			"base": 40,
-			"level": 5,
+			"base": 20,
+			"level": 3,
 			"additionalAttack": 50
 		},
 		"values": {
 			"base": 100,
-			"attack": 55,
+			"attack": 60,
 			"level": 5
 		}
 	},

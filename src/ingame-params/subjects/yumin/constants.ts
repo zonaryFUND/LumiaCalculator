@@ -52,7 +52,7 @@ export default {
     "R": {
         // 鶴召喚寺ダメージ
         "damage": {
-            "base": [50, 100, 150],
+            "base": [50, 110, 170],
             "amp": 45
         },
         // 鶴召喚的中時移動速度減少
@@ -64,7 +64,7 @@ export default {
         "second_attack": 1,
         // 鶴飛び上がりダメージ
         "second_damage": {
-            "base": [100, 200, 300],
+            "base": [100, 220, 340],
             "amp": 70,
             "targetMaxHP": 10
         },
@@ -80,7 +80,7 @@ export default {
         // 強化Q/E使用時シールド
         "shield": {
             "base": [40, 70, 100],
-            "amp": 25
+            "amp": 30
         }
     }
 }

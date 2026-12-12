@@ -141,7 +141,7 @@ export default {
         "max_stack": 5,
         // Blue＆Red色替え1スタックあたりダメージ
         "damage": {
-            "base": [15,20,25],
+            "base": [10,15,20],
             "additionalAttack": 80,
             "criticalChance": 50
         },

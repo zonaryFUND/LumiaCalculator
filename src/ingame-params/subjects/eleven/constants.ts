@@ -62,7 +62,7 @@ export default {
             "attack": 50,
             "additionalMaxHP": 20
         },
-        "cooldown": [16,15.5,15,14.5,14]
+        "cooldown": [17,16.5,16,15.5,15]
     },
     "R": {
         // 効果時間

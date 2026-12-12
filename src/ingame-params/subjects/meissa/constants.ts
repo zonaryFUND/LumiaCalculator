@@ -40,13 +40,13 @@ export default {
         // 1発目（1本あたり）のダメージ
         first_damage: {
             base: [50,67,84],
-            attack: 30,
+            attack: 25,
             targetHP: 4
         },
         // 2発目のダメージ
         second_damage: {
             base: [100,200,300],
-            attack: 120,
+            attack: 110,
             targetLostHP: 10
         },
         cooldown: [100,90,80]
@@ -69,7 +69,7 @@ export default {
         // スキルでダメージを与えたときの強化効果（1スタックあたり）
         buff: {
             duration: 5,
-            attack_speed: [8,9,10],
+            attack_speed: [4,6,8],
             skill_damage: [1,1.5,2],
             max_stack: 4
         }

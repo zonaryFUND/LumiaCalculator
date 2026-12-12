@@ -628,7 +628,7 @@
     {
         "attackPower": 13,
         "attackPowerByLv": 3,
-        "defense": 18,
+        "defense": 20,
         "attackSpeedRatio": 0.2,
         "lifeSteal": 0.08,
         "code": 202504,
@@ -830,7 +830,7 @@
     },
     {
         "defense": 25,
-        "skillAmp": 10,
+        "skillAmp": 15,
         "skillAmpByLevel": 5,
         "attackSpeedRatio": 0.2,
         "code": 202532,
@@ -866,7 +866,7 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 22,
+        "attackPower": 23,
         "maxHp": 150,
         "cooldownReduction": 15,
         "code": 203406,
@@ -1047,7 +1047,7 @@
     },
     {
         "attackPower": 22,
-        "maxHp": 200,
+        "maxHp": 220,
         "cooldownReduction": 20,
         "code": 203508,
         "armorType": "Arm",
@@ -1215,7 +1215,7 @@
     {
         "defense": 10,
         "skillAmp": 77,
-        "maxHp": 230,
+        "maxHp": 250,
         "cooldownReduction": 15,
         "code": 705619,
         "armorType": "Arm",
@@ -1435,7 +1435,7 @@
         "itemGrade": "Legend"
     },
     {
-        "attackPower": 25,
+        "attackPower": 24,
         "cooldownReduction": 10,
         "moveSpeed": 0.25,
         "code": 204508,

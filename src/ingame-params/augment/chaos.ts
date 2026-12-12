@@ -140,7 +140,7 @@ export default {
         // DoTの持続時間
         duration: 2,
         // クールダウン
-        cooldown: 10
+        cooldown: 9
     },
     // 徹甲弾
     stoppingPower: {

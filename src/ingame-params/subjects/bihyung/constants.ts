@@ -80,10 +80,10 @@ export default {
         "duration": 15,
         // 追加体力
         "additional_max_hp": {
-            "base": [150,325,500]
+            "base": [200,375,550]
         },
         "damage": {
-            "base": [120,270,420],
+            "base": [170,320,470],
             "additionalAttack": 170,
             "targetMaxHP": 10
         },

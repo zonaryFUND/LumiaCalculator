@@ -58,7 +58,7 @@ export default {
         // 眠気時間
         "drowsy": 2.25,
         // 睡眠時間
-        "sleep": 1.5,
+        "sleep": 2,
         // 睡眠解除時追加ダメージ
         "wakeup_damage": {
             "base": [100, 180, 240],

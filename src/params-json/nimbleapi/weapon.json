@@ -1036,7 +1036,7 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 65,
+        "attackPower": 63,
         "attackSpeedRatio": 0.2,
         "cooldownReduction": 10,
         "normalLifeSteal": 0.08,
