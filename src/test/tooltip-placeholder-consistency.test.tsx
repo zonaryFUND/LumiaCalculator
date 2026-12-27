@@ -1,7 +1,7 @@
 import * as React from "react";
 import { afterAll, describe, expect, test } from "vitest";
 import * as fs from "fs";
-import * as path from "path";
+import * as path from "node:path";
 import { renderHook } from "@testing-library/react";
 import { Locales } from "@app/App";
 import { ValueContext } from "components/tooltip/value-context";

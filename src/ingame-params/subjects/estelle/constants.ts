@@ -58,7 +58,7 @@ export default {
     "E2": {
         "damage": {
             "base": [60,85,110,135,160],
-            "amp": 70,
+            "amp": 60,
             "maxHP": 10
         },
         "cooldown": 2

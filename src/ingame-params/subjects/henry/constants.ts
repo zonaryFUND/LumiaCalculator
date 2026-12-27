@@ -61,9 +61,9 @@ export default {
             "effect": 40
         },
         // Qクールダウン減少（％）
-        "q_cooldown_reduction": 40,
+        "q_cooldown_reduction": 60,
         // Wクールダウン減少（％）
-        "w_cooldown_reduction": 20,
+        "w_cooldown_reduction": 30,
         "cooldown": [12, 11.5, 11, 10.5, 10]
     },
     "R": {

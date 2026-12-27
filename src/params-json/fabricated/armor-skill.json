@@ -693,8 +693,14 @@
 		"name": "healing_reduction"
 	},
 	"203511": {
-		"skillCode": 6008201,
-		"name": "healing_reduction"
+		"skillCode": [
+			6087001,
+			6008201
+		],
+		"name": [
+			"whittle",
+			"healing_reduction"
+		]
 	},
 	"203512": {
 		"skillCode": [

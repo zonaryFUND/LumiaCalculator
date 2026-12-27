@@ -10,7 +10,7 @@ export default {
     "Q": {
         "damage": {
             "base": [70,90,110,130,150],
-            "ninaAttack": 80
+            "ninaAttack": 90
         },
         // 移動速度減少
         "slow": {
@@ -45,7 +45,7 @@ export default {
             "ninaAttack": 70
         },
         // ニナ落下的中時エアボーン時間
-        "airborne": 0.5,
+        "airborne": 0.7,
         // 刃の刺繍拾得時移動速度増加
         "movement_speed": {
             "duration": 2,
@@ -64,7 +64,7 @@ export default {
         // 2回目ニナ移動ダメージ
         "second_damage": {
             "base": [50,80,110,140,170],
-            "ninaAttack": 60
+            "ninaAttack": 65
         },
         "cooldown": [14,13.5,13,12.5,12]
     },
@@ -84,9 +84,9 @@ export default {
         // 連結ライン的中継続時ダメージ最大倍率
         "damage_max_multipler": 2.5,
         // リンク中被ダメージ時対象ダメージ
-        "attacked_damage": 70,
+        "attacked_damage": 65,
         // リンク中被ダメージ時非対象ダメージ
-        "linked_damage": 60,
+        "linked_damage": 55,
         "cooldown": [80,70,60]
     },
     "T": {

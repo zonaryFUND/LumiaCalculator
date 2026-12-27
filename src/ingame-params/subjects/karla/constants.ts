@@ -1,7 +1,7 @@
 export default {
     "Q": {
         "damage": {
-            "attack": [123, 131, 139, 147, 155]
+            "attack": [118, 126, 134, 142, 150]
         },
         // 接続が維持されるスピアの最大個数
         "max": 2,
@@ -21,7 +21,7 @@ export default {
         "damage": {
             "base": [80, 105, 130, 155, 180],
             "attack": 30,
-            "amp": 75,
+            "amp": 78,
             "criticalChance": 65
         },
         // 移動速度減少
@@ -32,7 +32,7 @@ export default {
         // 的中時装填ゲージ獲得量
         "gauge": [30, 35, 40, 45, 50],
         // 的中1つあたりEクールダウン減少
-        "e_cooldown_reduction": [0.5, 0, 75, 1, 1.25, 1.5],
+        "e_cooldown_reduction": [0.5, 0.75, 1, 1.25, 1.5],
         // 複数ヒット時の2本目以降ダメージ減少（元ダメージ比％）
         "damage_reduction": 20,
         "cooldown": {

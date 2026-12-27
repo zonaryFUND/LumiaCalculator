@@ -3,7 +3,7 @@ export default {
         "damage": {
             "base": [90, 130, 170, 210, 250],
             "additionalAttack": 90,
-            "amp": 85
+            "amp": 90
         },
         // 移動速度減少
         "slow": {
@@ -15,7 +15,7 @@ export default {
             "duration": 2,
             "effect": [12, 14, 16, 18, 20]
         },
-        "cooldown": [7, 6.5, 6, 5.5, 5]
+        "cooldown": [6, 5.5, 5, 4.5, 4]
     },
     "W": {
         // 防御力上昇時間

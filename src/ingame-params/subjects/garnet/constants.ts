@@ -9,7 +9,7 @@ export default {
         // 1段目的中時移動速度減少
         "slow": {
             "duration": 1,
-            "effect": 40
+            "effect": 50
         },
         // 再使用可能時間
         "reuse": 4,
@@ -81,11 +81,11 @@ export default {
     },
     "R": {
         // 的中時束縛時間
-        "bind": 0.7,
+        "bind": 0.5,
         "damage": {
             "base": [75, 150, 225],
             "amp": 40,
-            "targetHP": 15
+            "targetHP": 12
         },
         // 的中後再使用可能時間
         "duration": 6,

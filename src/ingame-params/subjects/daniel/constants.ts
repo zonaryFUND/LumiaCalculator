@@ -42,7 +42,7 @@ export default {
         // インスピレーション爆発ダメージ
         "damage": {
             "base": [20,40,60,80,100],
-            "attack": 60
+            "attack": 55
         },
         // インスピレーション爆発時移動速度減少
         "slow": {
@@ -72,7 +72,7 @@ export default {
         // 潜伏中1ティックあたりダメージ
         "damage": {
             "base": [10,30,50],
-            "attack": 30
+            "attack": 25
         },
         // 潜伏中ダメージ最大ティック数
         "damage_count": 4,

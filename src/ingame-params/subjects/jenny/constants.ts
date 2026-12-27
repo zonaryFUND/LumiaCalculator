@@ -44,7 +44,7 @@ export default {
         "count": 3,
         // 強化基本攻撃追加ダメージ
         "damage": {
-            "base": [60, 95, 130, 165, 200],
+            "base": [60, 100, 140, 180, 220],
             "amp": 60
         },
         "cooldown": {

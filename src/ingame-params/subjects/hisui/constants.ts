@@ -132,7 +132,7 @@ export default {
         "qe_cooldown_reduction": [10, 15, 20],
         // 剣の記憶スタック消化時移動速度増加
         "movement_speed": {
-            "duration": 1,
+            "duration": 1.5,
             "effect": [10, 20, 30]
         }
     }

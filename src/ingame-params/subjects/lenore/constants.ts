@@ -15,7 +15,7 @@ export default {
             "duration": 2.5,
             "effect": {
                 "base": [70, 85, 100, 115, 130],
-                "amp": 30
+                "amp": 35
             }
         },
         "damage": {

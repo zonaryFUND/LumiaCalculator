@@ -18,7 +18,7 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 54,
+        "attackPower": 55,
         "attackSpeedRatio": 0.25,
         "code": 101404,
         "weaponType": "OneHandSword",
@@ -221,7 +221,8 @@
     },
     {
         "attackPower": 30,
-        "skillAmp": 82,
+        "skillAmp": 78,
+        "maxHp": 80,
         "code": 103404,
         "weaponType": "DualSword",
         "itemGrade": "Epic"
@@ -285,7 +286,7 @@
     {
         "attackPower": 34,
         "skillAmp": 75,
-        "maxHp": 80,
+        "maxHp": 100,
         "code": 104401,
         "weaponType": "Hammer",
         "itemGrade": "Epic"
@@ -349,7 +350,7 @@
     {
         "attackPower": 40,
         "skillAmp": 90,
-        "maxHp": 120,
+        "maxHp": 150,
         "code": 104503,
         "weaponType": "Hammer",
         "itemGrade": "Legend"
@@ -491,7 +492,7 @@
     },
     {
         "attackPower": 82,
-        "maxHp": 120,
+        "maxHp": 150,
         "code": 107408,
         "weaponType": "Spear",
         "itemGrade": "Epic"
@@ -606,7 +607,7 @@
     },
     {
         "attackPower": 40,
-        "skillAmp": 68,
+        "skillAmp": 71,
         "cooldownReduction": 10,
         "code": 109401,
         "weaponType": "Whip",
@@ -614,7 +615,7 @@
     },
     {
         "attackPower": 40,
-        "skillAmp": 82,
+        "skillAmp": 84,
         "moveSpeedRatio": 0.02,
         "code": 109403,
         "weaponType": "Whip",
@@ -656,7 +657,7 @@
     },
     {
         "attackPower": 45,
-        "skillAmp": 84,
+        "skillAmp": 86,
         "cooldownReduction": 15,
         "moveSpeedRatio": 0.02,
         "code": 109502,
@@ -688,8 +689,8 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 63,
-        "maxHp": 100,
+        "attackPower": 65,
+        "maxHp": 120,
         "moveSpeedRatio": 0.02,
         "code": 110407,
         "weaponType": "Glove",
@@ -697,7 +698,7 @@
     },
     {
         "attackPower": 32,
-        "skillAmp": 64,
+        "skillAmp": 66,
         "cooldownReduction": 15,
         "code": 110408,
         "weaponType": "Glove",
@@ -819,7 +820,7 @@
         "itemGrade": "Legend"
     },
     {
-        "attackPower": 60,
+        "attackPower": 62,
         "defense": 8,
         "attackSpeedRatio": 0.4,
         "cooldownReduction": 10,
@@ -864,7 +865,7 @@
     },
     {
         "attackPower": 76,
-        "attackSpeedRatio": 0.25,
+        "attackSpeedRatio": 0.3,
         "code": 112401,
         "weaponType": "HighAngleFire",
         "itemGrade": "Epic"
@@ -902,14 +903,14 @@
     },
     {
         "attackPower": 40,
-        "skillAmp": 94,
+        "skillAmp": 96,
         "code": 112407,
         "weaponType": "HighAngleFire",
         "itemGrade": "Legend"
     },
     {
         "attackPower": 33,
-        "skillAmp": 68,
+        "skillAmp": 70,
         "attackSpeedRatio": 0.2,
         "code": 112408,
         "weaponType": "HighAngleFire",
@@ -966,7 +967,7 @@
     },
     {
         "attackPower": 30,
-        "skillAmp": 66,
+        "skillAmp": 68,
         "cooldownReduction": 10,
         "code": 113409,
         "weaponType": "DirectFire",
@@ -1054,7 +1055,7 @@
     },
     {
         "attackPower": 72,
-        "attackSpeedRatio": 0.3,
+        "attackSpeedRatio": 0.35,
         "moveSpeedRatio": 0.02,
         "code": 114406,
         "weaponType": "Bow",
@@ -1188,7 +1189,7 @@
     },
     {
         "attackPower": 75,
-        "attackSpeedRatio": 0.3,
+        "attackSpeedRatio": 0.35,
         "cooldownReduction": 10,
         "code": 116405,
         "weaponType": "Pistol",
@@ -1205,7 +1206,7 @@
     },
     {
         "attackPower": 66,
-        "attackSpeedRatio": 0.3,
+        "attackSpeedRatio": 0.25,
         "code": 116407,
         "weaponType": "Pistol",
         "itemGrade": "Epic"
@@ -1255,7 +1256,7 @@
     {
         "attackPower": 75,
         "attackSpeedRatio": 0.25,
-        "normalLifeSteal": 0.08,
+        "normalLifeSteal": 0.1,
         "code": 117403,
         "weaponType": "AssaultRifle",
         "itemGrade": "Epic"
@@ -1291,7 +1292,7 @@
     },
     {
         "attackPower": 35,
-        "skillAmp": 82,
+        "skillAmp": 84,
         "attackSpeedRatio": 0.25,
         "code": 117407,
         "weaponType": "AssaultRifle",
@@ -1421,14 +1422,14 @@
     },
     {
         "attackPower": 38,
-        "skillAmp": 85,
+        "skillAmp": 82,
         "code": 119301,
         "weaponType": "Nunchaku",
         "itemGrade": "Epic"
     },
     {
         "attackPower": 35,
-        "skillAmp": 68,
+        "skillAmp": 70,
         "cooldownReduction": 10,
         "code": 119401,
         "weaponType": "Nunchaku",
@@ -1451,7 +1452,7 @@
     },
     {
         "attackPower": 56,
-        "attackSpeedRatio": 0.15,
+        "attackSpeedRatio": 0.2,
         "criticalStrikeChance": 0.25,
         "code": 119404,
         "weaponType": "Nunchaku",
@@ -1469,7 +1470,7 @@
     },
     {
         "attackPower": 38,
-        "skillAmp": 86,
+        "skillAmp": 88,
         "cooldownReduction": 15,
         "code": 119502,
         "weaponType": "Nunchaku",
@@ -1491,7 +1492,7 @@
     },
     {
         "attackPower": 25,
-        "skillAmp": 71,
+        "skillAmp": 73,
         "cooldownReduction": 10,
         "code": 120302,
         "weaponType": "Rapier",
@@ -1524,7 +1525,7 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 62,
+        "attackPower": 64,
         "criticalStrikeChance": 0.22,
         "criticalStrikeDamage": 0.09,
         "code": 120404,
@@ -1558,7 +1559,7 @@
     },
     {
         "attackPower": 57,
-        "maxHp": 120,
+        "maxHp": 150,
         "attackSpeedRatio": 0.3,
         "code": 120408,
         "weaponType": "Rapier",
@@ -1573,7 +1574,7 @@
         "itemGrade": "Legend"
     },
     {
-        "attackPower": 8,
+        "attackPower": 10,
         "adaptiveForce": 58,
         "attackSpeedRatio": 0.3,
         "criticalStrikeDamage": 0.12,
@@ -1585,7 +1586,7 @@
     },
     {
         "attackPower": 60,
-        "maxHp": 150,
+        "maxHp": 180,
         "attackSpeedRatio": 0.3,
         "code": 120503,
         "weaponType": "Rapier",
@@ -1645,8 +1646,8 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 64,
-        "attackSpeedRatio": 0.4,
+        "attackPower": 65,
+        "attackSpeedRatio": 0.42,
         "code": 121407,
         "weaponType": "Guitar",
         "itemGrade": "Epic"
@@ -1693,7 +1694,7 @@
         "itemGrade": "Epic"
     },
     {
-        "attackPower": 58,
+        "attackPower": 61,
         "attackSpeedRatio": 0.2,
         "cooldownReduction": 15,
         "sightRange": 1,
@@ -1748,7 +1749,7 @@
         "itemGrade": "Mythic"
     },
     {
-        "attackPower": 72,
+        "attackPower": 74,
         "attackSpeedRatio": 0.4,
         "cooldownReduction": 15,
         "sightRange": 1,
@@ -1775,7 +1776,7 @@
     {
         "attackPower": 25,
         "skillAmp": 66,
-        "maxHp": 70,
+        "maxHp": 100,
         "cooldownReduction": 10,
         "code": 130402,
         "weaponType": "Arcana",
@@ -1800,7 +1801,7 @@
     },
     {
         "attackPower": 40,
-        "skillAmp": 97,
+        "skillAmp": 100,
         "code": 130405,
         "weaponType": "Arcana",
         "itemGrade": "Legend"
@@ -2227,7 +2228,7 @@
         "shard": "blue"
     },
     {
-        "attackPower": 64,
+        "attackPower": 66,
         "attackSpeedRatio": 0.3,
         "criticalStrikeChance": 0.2,
         "criticalStrikeDamage": 0.1,

@@ -38,7 +38,7 @@ export default {
         // 融合爆弾最大設置数
         "max_set": 3,
         // 作成された融合爆弾1レベルあたりクールダウン増加（秒）
-        "cooldown_increase": 1.25,
+        "cooldown_increase": 1.1,
         // 融合爆弾1レベルあたりダメージ
         "damage": {
             "base": [60,85,110,135,160],
@@ -50,7 +50,7 @@ export default {
             "effect": 75
         },
         "cooldown": {
-            "constant": 1.25
+            "constant": 1.1
         }
     },
     "T": {

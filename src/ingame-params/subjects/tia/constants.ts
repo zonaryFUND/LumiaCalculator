@@ -89,10 +89,10 @@ export default {
         // 赤青：祝福のリス
         "rb": {
             // 自己回復量（与ダメージ比％）
-            "heal": 170,
+            "heal": 80,
             // 移動速度増加
             "movement_speed": {
-                "duration": 2,
+                "duration": 2.5,
                 "effect": [20, 25, 30, 35, 40]
             },
             "damage": {

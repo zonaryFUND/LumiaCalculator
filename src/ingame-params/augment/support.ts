@@ -78,7 +78,7 @@ export default {
         // 対象の最大体力比シールド最大値
         maxShield: 35,
         shield: {
-            base: 40,
+            base: 50,
             level: 5
         }
     },

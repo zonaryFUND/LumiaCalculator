@@ -140,7 +140,7 @@ export default {
     "LyAnhT": {
         // 憑依状態に変身時自己回復
         "possessing_heal": {
-            "lostHP": 20
+            "lostHP": 25
         },
         // 非戦闘状態での1秒あたり侵食ゲージ減少量
         "thrash_decline": 50,

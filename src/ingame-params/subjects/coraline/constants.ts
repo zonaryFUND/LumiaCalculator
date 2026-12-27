@@ -60,7 +60,7 @@ export default {
             "duration": 2.5,
             "effect": {
                 "base": [60,85,110,135,160],
-                "amp": 35
+                "amp": 40
             }
         },
         // 黒鏡通過後ダメージ
@@ -73,7 +73,7 @@ export default {
         // 黒鏡通過弾的中対象防御力減少
         "black_mirror_defense_reduction": {
             "duration": 3,
-            "effect": [10,11,12,13,14]
+            "effect": [12,13,14,15,16]
         },
         "cooldown": [14,13,12,11,10]
     },
@@ -99,7 +99,7 @@ export default {
         // 強化基本攻撃的中時E以外の基本スキルクールダウン減少
         "qw_cooldown_reduction": 60,
         // 的中時クールダウン減少
-        "cooldown_reduction": 8,
+        "cooldown_reduction": 10,
         "cooldown": [28,25,22]
     },
     "T": {

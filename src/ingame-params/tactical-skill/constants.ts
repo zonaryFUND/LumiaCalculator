@@ -180,7 +180,7 @@ export default {
     // ライトウィング
     wingsOfLight: {
         // 基本持続時間
-        duration: 7,
+        duration: 8,
         // 移動速度増加
         movementSpeed: {
             base: [15, 20],
@@ -216,7 +216,7 @@ export default {
         // 移動速度減少
         slow: {
             duration: 1,
-            effect: 30
+            effect: 35
         },
         // Lv2 防御力低下
         defense_down: {

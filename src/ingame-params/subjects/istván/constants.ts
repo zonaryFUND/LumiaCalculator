@@ -31,7 +31,7 @@ export default {
         "shield": {
             "duration": 2.5,
             "effect": {
-                "base": [50, 70, 90, 110, 130],
+                "base": [50, 75, 100, 125, 150],
                 "attack": 100
             }
         },
@@ -55,13 +55,13 @@ export default {
     },
     "E": {
         "damage": {
-            "base": [60, 80, 100, 120, 140],
-            "attack": 80
+            "base": [80, 100, 120, 140, 160],
+            "attack": 65
         },
         // 防御力減少
         "defense_down": {
             "duration": 3,
-            "effect": 12
+            "effect": 15
         },
         // もう一つの可能性ダメージ
         "variable_damage": {

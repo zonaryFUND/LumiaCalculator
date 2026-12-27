@@ -17,7 +17,7 @@ export default {
         // 束縛状態の敵に与える強化ダメージ
         "enhanced_damage": {
             "base": [90,130,170,210,250],
-            "attack": 100
+            "attack": 120
         },
         // 束縛状態の敵に与える強化移動速度減少
         "enhanced_slow": {
@@ -44,7 +44,7 @@ export default {
             "constant": 1
         },
         "charge": {
-            "time": [18,17,16,15,14],
+            "time": [16,15,14,13,12],
             "max": [2,2,3,3,4]
         }
     },

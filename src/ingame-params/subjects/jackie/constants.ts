@@ -55,7 +55,7 @@ export default {
         // 再使用時ダメージが最大になる対象体力（％）
         "finish_multiplier_max_hp": 30,
         // 再使用時与ダメージ比自己回復（％）
-        "heal": 25,
+        "heal": 40,
         "cooldown": [70, 65, 60]
     },
     "T": {

@@ -97,7 +97,7 @@ export default {
             "effect": 90
         },
         // スキル的中時スキルダメージ増幅量（％）
-        "skill_damage_add": [20,30,40,50],
+        "skill_damage_add": [18,30,42,54],
         "cooldown": {
             "constant": 3
         }

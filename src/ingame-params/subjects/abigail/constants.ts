@@ -29,7 +29,7 @@ export default {
         "shield": {
             "duration": 2.5,
             "amount": {
-                "base": [50,75,100,125,150],
+                "base": [70,95,120,145,170],
                 "amp": 40
             }
         },
